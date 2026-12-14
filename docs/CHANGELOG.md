@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.27] - 2026-12-14
+
 ### Fixed
 
 - Removed the ASP.NET Core framework reference. The package uses no ASP.NET Core API, and the
