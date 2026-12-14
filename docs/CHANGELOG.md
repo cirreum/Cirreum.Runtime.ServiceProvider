@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Removed the ASP.NET Core framework reference. The package uses no ASP.NET Core API, and the
+  reference made every application that depends on it load the ASP.NET Core shared framework.
+
+### Updated
+
+- Updated NuGet packages (.NET 10.0.16 security servicing wave).
+
 ## [1.0.26] - 2026-11-29
 
 ### Updated
